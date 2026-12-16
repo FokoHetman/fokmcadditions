@@ -1,0 +1,11 @@
+{
+  "item.fokmcadditions.boozy_hot_chocolate": "Boozy Hot Chocolate",
+  "fluid.fokmcadditions.boozy_hot_chocolate": "Boozy Hot Chocolate",
+  "fokmcadditions.configuration.title": "FokMC-Additions Configs",
+  "fokmcadditions.configuration.section.fokmcadditions.common.toml": "FokMC-Additions Configs",
+  "fokmcadditions.configuration.section.fokmcadditions.common.toml.title": "FokMC-Additions Configs",
+  "fokmcadditions.configuration.items": "Item List",
+  "fokmcadditions.configuration.logDirtBlock": "Log Dirt Block",
+  "fokmcadditions.configuration.magicNumberIntroduction": "Magic Number Text",
+  "fokmcadditions.configuration.magicNumber": "Magic Number"
+}

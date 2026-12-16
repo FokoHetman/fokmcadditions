@@ -1,0 +1,17 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "id": "fokmcadditions:boozy_hot_chocolate",
+    "amount": 250
+  },
+  "container": {
+    "id": "brewinandchewin:saccharine_rum",
+    "count": 1
+  },
+  "output": {
+    "id": "fokmcadditions:boozy_hot_chocolate",
+    "count": 1
+  },
+  "strict": false,
+  "can_fill": true
+}

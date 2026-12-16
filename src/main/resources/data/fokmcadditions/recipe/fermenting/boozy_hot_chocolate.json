@@ -1,0 +1,32 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "ingredients": [
+    {
+      "item": "festive_delight:gingerbread_cookie_flake"
+    },
+    {
+      "item": "minecraft:spruce_sapling"
+    },
+    {
+      "item": "yungscavebiomes:frost_lily"
+    },
+    {
+      "item": "friendsandfoes:totem_of_freezing"
+    }
+  ],
+  "result": {
+    "id": "fokmcadditions:boozy_hot_chocolate",
+    "amount": 1000
+  },
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#fokmcadditions:chocolate"
+    },
+    "unit": "millibuckets"
+  },
+  "unit": "millibuckets",
+  "experience": 1.2,
+  "cookingtime": 4800,
+  "temperature": 5
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fokmcadditions:item/boozy_hot_chocolate"
+  }
+}
