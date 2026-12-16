@@ -6,6 +6,8 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.food.FoodProperties;
@@ -20,7 +22,7 @@ public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(FokMCAdditions.MODID);
 
     public static final DeferredItem<Item> BOOZY_HOT_CHOCOLATE = ITEMS.register("boozy_hot_chocolate",
-            () -> new Item(
+            () -> new Beverage(
                     new Item.Properties().stacksTo(16).craftRemainder(BnCItems.TANKARD)
                     .food(new FoodProperties.Builder().nutrition(12).saturationModifier(0.8f)
                             .effect(new MobEffectInstance(BnCEffects.TIPSY, 7200, 2), 1.0F)
