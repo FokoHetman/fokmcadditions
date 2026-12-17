@@ -70,16 +70,6 @@ public class FokMCAdditions {
     
 
     private void commonSetup(FMLCommonSetupEvent event) {
-        ResourceLocation location =
-                ResourceLocation.fromNamespaceAndPath(
-                        "fokmcadditions",
-                        "models/block/boozy_hot_chocolate.json"
-                );
-
-        ResourceManager manager =
-                Minecraft.getInstance().getResourceManager();
-
-        System.out.println("MODEL EXISTS: " + manager.getResource(location).isPresent());
         LOGGER.info("FokMC init");
         brewinandchewinTab = BuiltInRegistries.CREATIVE_MODE_TAB.getResourceKey(BnCCreativeTabs.TAB_BREWIN_AND_CHEWIN).orElseThrow();
     }

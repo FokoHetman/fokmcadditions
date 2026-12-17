@@ -1,5 +1,6 @@
 package at.hetman.fokmcadditions;
 
+import at.hetman.fokmcadditions.fluids.ModFluidEvent;
 import at.hetman.fokmcadditions.fluids.ModFluids;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.resources.model.Material;
@@ -23,7 +24,6 @@ public class FokMCAdditionsClient {
         // Do not forget to add translations for your config options to the en_us.json file.
         container.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
     }
-
     @SubscribeEvent
     static void onClientSetup(FMLClientSetupEvent event) {
         // Some client setup code
